@@ -1,1 +1,1 @@
-Welcome to the co110a wiki!
+計算機結構
