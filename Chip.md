@@ -70,4 +70,4 @@ ROM32K(address= ,out= ) /* Instruction memory of the Hack platform (ROM, built-i
 
 Screen(in= ,load= ,address= ,out= ) /* Screen memory map (built-in) */
 
-Xor(a= ,b= ,out= ) /* Xor gate *
+Xor(a= ,b= ,out= ) /* Xor gate */
