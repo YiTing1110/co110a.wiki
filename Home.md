@@ -1,4 +1,4 @@
-Welcome to the 110910526 張貽婷 wiki!
+110910526 張貽婷
 
 1. nand2tetris 習題  
 > [第一章](https://github.com/YiTing1110/co110a/wiki/第一章-習題)  
