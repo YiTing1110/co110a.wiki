@@ -10,3 +10,5 @@ Welcome to the co110a wiki!
 2. 補充教材學習報告
 
 3. 平時小作業
+
+> [第三週 課堂習題](https://github.com/YiTing1110/co110a/wiki/%E8%AD%89%E6%98%8E-(x---y')'-=-y---x)
